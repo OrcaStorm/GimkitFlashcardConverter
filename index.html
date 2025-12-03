@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimkit Flashcard Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Gimkit Flashcard Converter</h1>
+            <p class="subtitle">Convert your definitions to Gimkit CSV format</p>
+        </header>
+
+        <div class="import-section" id="importSection">
+            <h2>Paste Your Definitions</h2>
+            <p class="instructions">Format: <code>Term: definition</code> (one per line)</p>
+            <textarea id="importText"
+                placeholder="Red: a color&#10;Blue: the color of the sky&#10;Green: the color of grass"></textarea>
+            <button id="convertBtn" class="btn-primary">Convert to CSV</button>
+        </div>
+
+        <div class="output-section hidden" id="outputSection">
+            <div class="stats">
+                <span id="cardCount">0 cards converted</span>
+                <button id="backToImport" class="btn-secondary">Convert More</button>
+            </div>
+
+            <h2>Gimkit Format (Tab-Separated)</h2>
+            <p class="instructions">Copy this and paste into Gimkit's import box</p>
+            <textarea id="outputText" readonly></textarea>
+            <div class="button-group">
+                <button id="copyBtn" class="btn-primary">Copy to Clipboard</button>
+                <button id="downloadBtn" class="btn-secondary">Download TXT File</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
